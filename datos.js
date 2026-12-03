@@ -1,0 +1,45 @@
+/* Catálogo local de respaldo: se pinta al instante y se sustituye por datos vivos si hay red. */
+window.SEMILLA = {
+  peliculas: [
+    { slug: "1003596-avengers-doomsday", titulo: "Avengers: Doomsday", poster: "https://primeshows.org/tmdb/image/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg", anio: "2026", nota: "" },
+    { slug: "1137888-the-man-with-the-bag", titulo: "The Man with the Bag", poster: "https://primeshows.org/tmdb/image/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg", anio: "2026", nota: "5.8" },
+    { slug: "1170608-dune-part-three", titulo: "Dune: Part Three", poster: "https://primeshows.org/tmdb/image/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg", anio: "2026", nota: "" },
+    { slug: "1153576-street-fighter", titulo: "Street Fighter", poster: "https://primeshows.org/tmdb/image/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg", anio: "2026", nota: "6.5" },
+    { slug: "969681-spider-man-brand-new-day", titulo: "Spider-Man: Brand New Day", poster: "https://primeshows.org/tmdb/image/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg", anio: "2026", nota: "8.4" },
+    { slug: "1255833-whalefall", titulo: "Whalefall", poster: "https://primeshows.org/tmdb/image/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg", anio: "2026", nota: "7.1" },
+    { slug: "1300968-the-hunger-games-sunrise-on-the-reaping", titulo: "The Hunger Games: Sunrise on the Reaping", poster: "https://primeshows.org/tmdb/image/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg", anio: "2026", nota: "7.6" },
+    { slug: "1368337-the-odyssey", titulo: "The Odyssey", poster: "https://primeshows.org/tmdb/image/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg", anio: "2026", nota: "8.0" },
+    { slug: "1400940-clayface", titulo: "Clayface", poster: "https://primeshows.org/tmdb/image/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg", anio: "2026", nota: "7.5" },
+    { slug: "1078446-violent-night-2", titulo: "Violent Night 2", poster: "https://primeshows.org/tmdb/image/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg", anio: "2026", nota: "6.8" },
+    { slug: "1588626-in-a-holidaze", titulo: "In a Holidaze", poster: "https://primeshows.org/tmdb/image/w500/umvhsREOf98f4T6F1MIa6XlSJz6.jpg", anio: "2026", nota: "7.2" },
+    { slug: "1381071-godzilla-minus-zero", titulo: "Godzilla Minus Zero", poster: "https://primeshows.org/tmdb/image/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg", anio: "2026", nota: "7.6" },
+    { slug: "1422041-la-bola-negra", titulo: "LA BOLA NEGRA", poster: "https://primeshows.org/tmdb/image/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg", anio: "2026", nota: "7.9" },
+    { slug: "791523-wildwood", titulo: "Wildwood", poster: "https://primeshows.org/tmdb/image/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg", anio: "2026", nota: "8.5" },
+    { slug: "1765072-you-can-see-everything", titulo: "You Can See Everything", poster: "https://primeshows.org/tmdb/image/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg", anio: "2026", nota: "8.4" },
+    { slug: "1280115-way-of-the-warrior-kid", titulo: "Way of the Warrior Kid", poster: "https://primeshows.org/tmdb/image/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg", anio: "2026", nota: "8.0" },
+    { slug: "1551025-guarding-stars", titulo: "Guarding Stars", poster: "https://primeshows.org/tmdb/image/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg", anio: "2026", nota: "6.7" },
+    { slug: "1417668-star-wars-starfighter", titulo: "Star Wars: Starfighter", poster: "https://primeshows.org/tmdb/image/w500/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg", anio: "2027", nota: "" }
+  ],
+  series: [
+    { slug: "171802-blade-runner-2099", titulo: "Blade Runner 2099", poster: "https://primeshows.org/tmdb/image/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg", anio: "2026", nota: "6.2" },
+    { slug: "84773-the-lord-of-the-rings-the-rings-of-power", titulo: "The Lord of the Rings: The Rings of Power", poster: "https://primeshows.org/tmdb/image/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg", anio: "2022", nota: "7.2" },
+    { slug: "130853-bad-monkey", titulo: "Bad Monkey", poster: "https://primeshows.org/tmdb/image/w500/sDbpr5VoxlcQvzvWFECr7bXCAwg.jpg", anio: "2024", nota: "7.2" },
+    { slug: "326247-fool-night", titulo: "Fool Night", poster: "https://primeshows.org/tmdb/image/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg", anio: "2026", nota: "8.8" },
+    { slug: "244447-the-hunting-wives", titulo: "The Hunting Wives", poster: "https://primeshows.org/tmdb/image/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg", anio: "2025", nota: "6.9" },
+    { slug: "259909-dexter-resurrection", titulo: "Dexter: Resurrection", poster: "https://primeshows.org/tmdb/image/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg", anio: "2025", nota: "8.5" },
+    { slug: "247718-mobland", titulo: "MobLand", poster: "https://primeshows.org/tmdb/image/w500/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg", anio: "2025", nota: "8.7" },
+    { slug: "213375-visionquest", titulo: "VisionQuest", poster: "https://primeshows.org/tmdb/image/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg", anio: "2026", nota: "8.2" },
+    { slug: "224377-harry-potter", titulo: "Harry Potter", poster: "https://primeshows.org/tmdb/image/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg", anio: "2026", nota: "" },
+    { slug: "293607-100-days-of-deception", titulo: "100 Days of Deception", poster: "https://primeshows.org/tmdb/image/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg", anio: "2026", nota: "9.1" },
+    { slug: "279246-the-remarried-empress", titulo: "The Remarried Empress", poster: "https://primeshows.org/tmdb/image/w500/3x6c9ybt0762idyzIifUZeTD5MZ.jpg", anio: "2026", nota: "8.8" },
+    { slug: "292741-nocturne", titulo: "Nocturne", poster: "https://primeshows.org/tmdb/image/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg", anio: "2026", nota: "7.6" },
+    { slug: "124364-from", titulo: "FROM", poster: "https://primeshows.org/tmdb/image/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg", anio: "2022", nota: "8.5" },
+    { slug: "117488-yellowjackets", titulo: "Yellowjackets", poster: "https://primeshows.org/tmdb/image/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg", anio: "2021", nota: "7.4" },
+    { slug: "290856-marshals", titulo: "Marshals", poster: "https://primeshows.org/tmdb/image/w500/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg", anio: "2026", nota: "8.0" },
+    { slug: "253372-the-institute", titulo: "The Institute", poster: "https://primeshows.org/tmdb/image/w500/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg", anio: "2025", nota: "7.5" },
+    { slug: "316702-final-table", titulo: "Final Table", poster: "https://primeshows.org/tmdb/image/w500/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg", anio: "2026", nota: "8.9" },
+    { slug: "220542-the-apothecary-diaries", titulo: "The Apothecary Diaries", poster: "https://primeshows.org/tmdb/image/w500/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg", anio: "2023", nota: "8.7" },
+    { slug: "254630-12-12-12", titulo: "12 12 12", poster: "https://primeshows.org/tmdb/image/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg", anio: "2026", nota: "6.3" },
+    { slug: "338938-i-miss-you", titulo: "I Miss You", poster: "https://primeshows.org/tmdb/image/w500/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg", anio: "2026", nota: "9.0" }
+  ]
+};
